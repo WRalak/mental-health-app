@@ -1,11 +1,11 @@
-import React from 'react'
-
-function layout() {
+export default function AuthLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <div>
-      
+    <div className="min-h-screen bg-background text-foreground">
+      {children}
     </div>
-  )
+  );
 }
-
-export default layout
